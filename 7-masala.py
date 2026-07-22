@@ -5,3 +5,4 @@ for i in natija['branches']:
     for j in i['students']:
         if j['course'].lower() == 'python':
             print(i['name'])
+f.close()
